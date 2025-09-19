@@ -1,0 +1,47 @@
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+}
+
+button {
+    background-color: aqua;
+    transition: background-color 0.5s;
+}
+button:hover {
+    background-color: brown;
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+.box {
+
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    animation: fadein 1s ease-in infinite alternate
+}
+
+@media {max-width: 600px;} {
+    body {
+        background-color: blueviolet;
+    }
+    .container {
+        diplay: flex;
+    }
+    
+    .grid { display:grid; }
+}
